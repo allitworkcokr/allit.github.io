@@ -107,6 +107,7 @@ body {
     will-change: transform;
 }
 
+.hero-slide--daehyun { --hero-slide-bg: url("../images/gravure/engraved-cylinder.jpg"); }
 .hero-slide--dynesoze { --hero-slide-bg: url("../images/banner-dain-ingredients.jpg"); }
 .hero-slide--sammin { --hero-slide-bg: url("../images/banner-sammin-lamination.jpg"); }
 .hero-slide--hpm { --hero-slide-bg: url("../images/banner-hpm-packaging.jpg"); }
