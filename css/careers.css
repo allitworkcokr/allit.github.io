@@ -1,3 +1,40 @@
+.career-roles { scroll-margin-top: 80px; }
+.role-scenario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(20px, 4vw, 64px);
+    margin: 22px 0 clamp(26px, 3vw, 44px);
+    padding: clamp(20px, 3vw, 42px);
+    background: #e2efe8;
+    border-inline-start: 4px solid #385e52;
+}
+.role-scenario p, .role-examples p { color: #39544a; line-height: 1.75; }
+.role-scenario .role-statement {
+    max-width: 16em;
+    font-size: clamp(24px, 2.5vw, 38px);
+    font-weight: 700;
+    color: #173d32;
+    letter-spacing: -.055em;
+    line-height: 1.3;
+    text-wrap: balance;
+}
+.role-examples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(22px, 3vw, 44px); }
+.role-examples article { border-top: 1px solid #93afa1; padding-top: 16px; }
+.role-examples h3 { color: #28624f; font-size: 17px; }
+.role-examples .role-task {
+    margin: 10px 0;
+    color: #162e26;
+    font-size: clamp(19px, 1.65vw, 25px);
+    font-weight: 650;
+    line-height: 1.45;
+    letter-spacing: -.045em;
+}
+@media (max-width: 850px) {
+    .role-scenario, .role-examples { grid-template-columns: 1fr; }
+    .role-scenario { gap: 12px; }
+}
+
 .career-track {
     border-top: 1px solid #b7c8be;
     color: #193831;
