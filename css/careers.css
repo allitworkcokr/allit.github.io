@@ -35,3 +35,7 @@
 .track-body p, .track-body ol { color: #465a50; line-height: 1.75; }
 .track-body ol { padding-inline-start: 1.5em; }
 #apply { scroll-margin-top: 80px; }
+
+@media (max-width: 760px) {
+    .product-intro .product-photo { height: auto; }
+}
