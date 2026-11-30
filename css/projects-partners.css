@@ -101,6 +101,12 @@
     background: #fff;
 }
 .partner-card h4 { margin-top: 0; }
+.partner-card--daehyun {
+    background: linear-gradient(90deg, #071b30 0%, #071b30eb 40%, #071b3040 100%),
+        url("../images/banner-daehyun-gravure.webp") right center / cover;
+    color: #fff;
+}
+.partner-card--daehyun :is(h4, .partner-legal, .partner-tags) { color: inherit; }
 .partner-focus { margin-top: 12px; font-weight: 600; }
 .partner-tags { margin-top: 12px; }
 .partner-tag + .partner-tag::before { content: "·" / ""; margin-right: .25em; }
