@@ -1,7 +1,8 @@
 .newsroom .page-breadcrumb { background: #f9faf7; border-color: #d7dfd9; }
 .news-hero {
-    padding-block: clamp(36px, 4vw, 64px);
-    background: #142925;
+    padding-block: clamp(48px, 6vw, 96px);
+    background: linear-gradient(90deg, #102725ed, #102725ad 46%, transparent 80%),
+        url("../images/news-editorial-desk.jpg") center / cover #142925;
     color: #fff;
 }
 .news-hero h1 {
@@ -63,13 +64,29 @@
     background: white;
     overflow: hidden;
 }
-.news-photo { width: 100%; aspect-ratio: 3; display: block; object-fit: cover; }
+.news-photo { width: 100%; height: auto; aspect-ratio: 3; display: block; object-fit: cover; }
 .news-feature .news-meta { margin: 17px clamp(16px, 1.8vw, 26px) 7px; }
 .news-feature .news-content { padding: 0 clamp(16px, 1.8vw, 26px) 22px; }
 .news-card:target { outline: 2px solid #628575; outline-offset: 2px; }
 .newsroom [hidden] { display: none; }
 
+@media (min-width: 761px) {
+    .news-lead {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        grid-template-rows: auto 1fr;
+    }
+    .news-lead .news-photo { grid-row: span 2; height: 100%; min-height: 0; }
+}
+
 @media (max-width: 760px) {
+    .news-hero {
+        background-image: linear-gradient(90deg, #102725f2, #102725cc 50%, #10272552),
+            url("../images/news-editorial-desk.jpg");
+        background-position: center, 66% center;
+    }
+    .news-hero p { max-width: 19em; }
     .news-card { scroll-margin-top: 76px; }
     .news-list, .news-card { grid-template-columns: 1fr; }
     .news-card { gap: 6px; }
