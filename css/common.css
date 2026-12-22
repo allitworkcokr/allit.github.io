@@ -111,6 +111,7 @@ body {
 .hero-slide--sammin { --hero-slide-bg: url("../images/banner-sammin-lamination.jpg"); }
 .hero-slide--hpm { --hero-slide-bg: url("../images/banner-hpm-packaging.jpg"); }
 .hero-slide--steel { --hero-slide-bg: url("../images/banner-steel-fabrication.jpg"); }
+.hero-slide--report { --hero-slide-bg: url("../images/report-2026-hero.jpg"); background-color: #043a5e; background-position: right center; }
 
 .hero-slide {
     flex: 0 0 100%;
@@ -380,6 +381,8 @@ body {
 
 /* 반응형 디자인 */
 @media (max-width: 768px) {
+    .hero-slide--report { background-image: none; }
+
     .hero-slide--phase2 {
         --entrance-photo-height: clamp(92px, 15vw, 116px);
         background-color: #04080f;
