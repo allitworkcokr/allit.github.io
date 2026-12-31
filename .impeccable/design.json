@@ -184,19 +184,19 @@
           "oklch(95% 0.019 248)"
         ]
       },
-      "banner-blue": {
+      "report-blue": {
         "role": "secondary",
-        "displayName": "배너 파랑",
-        "canonical": "#507dbc",
+        "displayName": "리포트 파랑",
+        "canonical": "#416ca8",
         "tonalRamp": [
-          "oklch(15% 0.060 257)",
-          "oklch(27% 0.087 257)",
-          "oklch(39% 0.109 257)",
-          "oklch(51% 0.109 257)",
-          "oklch(63% 0.109 257)",
-          "oklch(75% 0.093 257)",
-          "oklch(86% 0.060 257)",
-          "oklch(95% 0.033 257)"
+          "oklch(15% 0.059 257)",
+          "oklch(27% 0.085 257)",
+          "oklch(39% 0.107 257)",
+          "oklch(51% 0.107 257)",
+          "oklch(63% 0.107 257)",
+          "oklch(75% 0.091 257)",
+          "oklch(86% 0.059 257)",
+          "oklch(95% 0.032 257)"
         ]
       },
       "growth-coral": {
@@ -379,6 +379,21 @@
           "oklch(95% 0.026 243)"
         ]
       },
+      "focus-green": {
+        "role": "neutral",
+        "displayName": "초점 녹색",
+        "canonical": "#007565",
+        "tonalRamp": [
+          "oklch(15% 0.051 179)",
+          "oklch(27% 0.074 179)",
+          "oklch(39% 0.092 179)",
+          "oklch(51% 0.092 179)",
+          "oklch(63% 0.092 179)",
+          "oklch(75% 0.078 179)",
+          "oklch(86% 0.051 179)",
+          "oklch(95% 0.028 179)"
+        ]
+      },
       "footer-ink": {
         "role": "neutral",
         "displayName": "푸터 먹색",
@@ -437,14 +452,14 @@
         "purpose": "데스크톱 하위 메뉴."
       },
       {
-        "name": "banner-button",
+        "name": "report-button",
         "value": "0 4px 15px rgba(0,0,0,0.1)",
-        "purpose": "메인 배너 버튼."
+        "purpose": "연간 리포트 버튼."
       },
       {
-        "name": "banner-button-hover",
+        "name": "report-button-hover",
         "value": "0 6px 20px rgba(0,0,0,0.15)",
-        "purpose": "메인 배너 버튼에 마우스를 올렸을 때."
+        "purpose": "연간 리포트 버튼에 마우스를 올렸을 때."
       }
     ],
     "motion": [
@@ -454,14 +469,9 @@
         "purpose": "카드 선과 그림자."
       },
       {
-        "name": "banner-button",
+        "name": "report-button",
         "value": "0.3s ease",
-        "purpose": "배너 버튼."
-      },
-      {
-        "name": "banner-slide",
-        "value": "0.55s ease",
-        "purpose": "메인 배너 전환. 5초 간격."
+        "purpose": "연간 리포트 버튼."
       }
     ],
     "breakpoints": [
@@ -501,12 +511,28 @@
       "css": ".ds-btn-contact{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:46px;box-sizing:border-box;padding:10px 20px;border:0;border-radius:8px;background:#193831;color:#fff;font-family:'Segoe UI Variable','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;} .ds-btn-contact:hover{background:#275248;} .ds-btn-contact:focus-visible{outline:3px solid #5087b1;outline-offset:3px;} .ds-btn-contact:active{background:#275248;}"
     },
     {
-      "name": "배너 버튼",
+      "name": "첫 화면 보조 버튼",
       "kind": "button",
-      "refersTo": "button-banner",
-      "description": "메인 배너와 연간 리포트 전용.",
-      "html": "<a class=\"ds-btn-banner\" href=\"#\">연간 리포트 보기</a>",
-      "css": ".ds-btn-banner{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:46px;box-sizing:border-box;padding:15px 30px;border:0;border-radius:50px;background:#507dbc;color:#fff;font-family:'Segoe UI Variable','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;font-weight:600;transition:all .3s ease;box-shadow:0 4px 15px rgba(0,0,0,.1);} .ds-btn-banner:hover{background:#507dbc;transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.15);} .ds-btn-banner:focus-visible{outline:3px solid #5087b1;outline-offset:3px;} .ds-btn-banner:active{background:#507dbc;}"
+      "refersTo": "button-hero-secondary",
+      "description": "짙은 도입부에서 전화 상담 다음가는 행동.",
+      "html": "<a class=\"ds-btn-hero2\" href=\"#\">솔루션 보기 <span aria-hidden=\"true\">↓</span></a>",
+      "css": ".ds-btn-hero2{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:50px;box-sizing:border-box;padding:10px 22px;border:1px solid #8ea69c;border-radius:8px;background:transparent;color:#fff;font-family:'Segoe UI Variable','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;} .ds-btn-hero2:hover{border-color:#fff;background:#275248;} .ds-btn-hero2:focus-visible{outline:3px solid #fff;outline-offset:3px;} .ds-btn-hero2:active{background:#275248;}"
+    },
+    {
+      "name": "헤더 전화 버튼",
+      "kind": "button",
+      "refersTo": "button-header-call",
+      "description": "모든 페이지의 헤더에서 전화 상담으로 연결.",
+      "html": "<a class=\"ds-btn-call\" href=\"#\">상담 문의 <span>010-8015-0400</span></a>",
+      "css": ".ds-btn-call{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 18px;border:0;border-radius:8px;background:#193831;color:#fff;font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;} .ds-btn-call:hover{background:#275248;} .ds-btn-call:focus-visible{outline:3px solid #007565;outline-offset:3px;} .ds-btn-call:active{background:#275248;}"
+    },
+    {
+      "name": "리포트 버튼",
+      "kind": "button",
+      "refersTo": "button-report",
+      "description": "연간 리포트 전용.",
+      "html": "<a class=\"ds-btn-report\" href=\"#\">연간 리포트 보기</a>",
+      "css": ".ds-btn-report{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:46px;box-sizing:border-box;padding:15px 30px;border:0;border-radius:50px;background:#416ca8;color:#fff;font-family:'Segoe UI Variable','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;font-weight:600;transition:all .3s ease;box-shadow:0 4px 15px rgba(0,0,0,.1);} .ds-btn-report:hover{background:#416ca8;transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.15);} .ds-btn-report:focus-visible{outline:3px solid #5087b1;outline-offset:3px;} .ds-btn-report:active{background:#416ca8;}"
     },
     {
       "name": "뉴스 필터",
@@ -538,7 +564,7 @@
       "refersTo": "nav-link",
       "description": "고정 헤더의 메뉴 항목.",
       "html": "<nav class=\"ds-nav\" aria-label=\"예시 메뉴\"><a href=\"#\" aria-current=\"page\">프로젝트·협력사</a><a href=\"#\">뉴스</a></nav>",
-      "css": ".ds-nav{display:flex;gap:18px;padding:18px;background:#fff;border-bottom:1px solid #dce4e1;font:600 15px 'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;letter-spacing:-.025em;} .ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;color:#354557;text-decoration:none;} .ds-nav a:hover,.ds-nav a[aria-current=\"page\"]{background:#edf3f9;color:#203751;} .ds-nav a:focus-visible{outline:3px solid #009c87;outline-offset:3px;} .ds-nav a:active{color:#043a5e;}"
+      "css": ".ds-nav{display:flex;gap:18px;padding:18px;background:#fff;border-bottom:1px solid #dce4e1;font:600 15px 'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;letter-spacing:-.025em;} .ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;color:#354557;text-decoration:none;} .ds-nav a:hover,.ds-nav a[aria-current=\"page\"]{background:#edf3f9;color:#203751;} .ds-nav a:focus-visible{outline:3px solid #007565;outline-offset:3px;} .ds-nav a:active{color:#043a5e;}"
     },
     {
       "name": "선으로 나눈 소식 목록",
@@ -592,7 +618,7 @@
       "Don't 카드마다 같은 장식용 아이콘을 반복한다.",
       "Don't `menu*.html`이나 `gravure-screen-*.html`의 가운데 정렬 히어로와 파란 그러데이션(#04080f에서 #507dbc)을 새 페이지에 가져온다.",
       "Don't 코랄(#ff6a4d)을 버튼이나 일반 강조에 쓴다.",
-      "Don't 배너 파랑(#507dbc)을 본문 링크나 작은 흰 글자의 바탕으로 쓴다. 흰 글자와의 명암비가 4.5:1에 못 미친다.",
+      "Don't 리포트 파랑(#416ca8)을 일반 페이지의 버튼이나 본문 링크에 쓴다.",
       "Don't 일반 페이지의 버튼을 알약형으로 만든다. 8px 모서리를 쓴다.",
       "Don't 매출 그래프에 금액으로 읽힐 수 있는 숫자를 넣는다. 성장률만 표시한다."
     ]
@@ -600,6 +626,6 @@
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "e73e6dc4469d1938dc48c9314f9d572c3aa4219912d974d32e84fd42cec5281f"
+    "digest": "22773dfde8d8b1469b5af3b6b78fa19694a1ba8e0559947075a3c14e60c558e9"
   }
 }
