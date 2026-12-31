@@ -34,6 +34,7 @@
     display: flex;
     align-items: center;
     gap: clamp(3px, 1vw, 18px);
+    margin-left: auto;
     color: #354557;
     font-size: 15px;
     font-weight: 600;
@@ -79,10 +80,31 @@
 }
 .nav-group li a { display: block; padding: 10px 12px; border-radius: 7px; }
 .nav-group li a:hover, .nav-group li a:focus-visible { background: var(--menu-tint); }
+.header-call {
+    order: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    margin-left: clamp(8px, 1.2vw, 20px);
+    padding: 0 18px;
+    border-radius: 8px;
+    background: #193831;
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.site-header .header-call { color: #fff; }
+.header-call:hover { background: #275248; }
+.header-call span { font-variant-numeric: tabular-nums; }
 .menu-switch { display: none; }
-.site-header :focus-visible, .home :focus-visible { outline: 3px solid #009c87; outline-offset: 3px; }
+.site-header :focus-visible, .home :focus-visible { outline: 3px solid #007565; outline-offset: 3px; }
+@media (max-width: 960px) {
+    .header-call span { display: none; }
+}
 @media (max-width: 760px) {
-    .site-bar { width: 100%; min-height: 64px; height: auto; padding: 0 6%; flex-wrap: wrap; }
+    .header-call { order: 0; margin-left: auto; margin-right: 8px; padding: 0 14px; font-size: 14px; }
+    .site-bar { width: 100%; min-height: 64px; height: auto; padding: 10px 6%; flex-wrap: wrap; }
     .site-header { position: static; }
     .site-header ~ .main-content { margin-top: 0; }
     .site-header.is-interactive { position: fixed; }
@@ -105,11 +127,12 @@
     .menu-switch i { width: 15px; height: 8px; border-block: 1.5px solid currentColor; }
     .site-links {
         width: 100%;
-        max-height: calc(100dvh - 65px);
+        max-height: calc(100dvh - 85px);
+        margin-top: 10px;
         overflow-y: auto;
         display: grid;
         gap: 3px;
-        padding: 6px 0 18px;
+        padding: 6px 0 8px;
         border-top: 1px solid #e6ecf0;
     }
     .is-interactive .menu-switch[aria-expanded="false"] + .site-links { display: none; }
