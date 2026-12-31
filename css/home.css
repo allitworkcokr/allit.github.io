@@ -139,6 +139,12 @@
 .home-partners li a { grid-template-columns: 9em 1fr auto; }
 .home-partners li a span:not([aria-hidden]) { font-weight: 400; color: #465a50; }
 .home-news time { color: #51665f; font-size: 13px; font-variant-numeric: tabular-nums; }
+.phase2 { display: grid; grid-template-columns: 1fr 1fr; margin-top: clamp(32px, 3.5vw, 56px); overflow: hidden; border: 1px solid #d7dfe4; border-radius: 14px; background: #fff; }
+.phase2-copy { align-self: center; padding: clamp(24px, 3vw, 48px); }
+.phase2 h3 { font-size: clamp(21px, 1.9vw, 30px); letter-spacing: -.045em; line-height: 1.35; }
+.phase2 p { max-width: 30em; margin-top: 10px; color: #526170; line-height: 1.75; }
+.phase2 a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; margin-top: 8px; color: #1c6656; font-weight: 650; text-underline-offset: 4px; }
+.phase2 img { display: block; width: 100%; height: 100%; min-height: 260px; object-fit: cover; object-position: right center; }
 .home-contact-layout { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 32px; }
 .contact-call { border-color: #193831; background: #193831; }
 .contact-call:hover { background: #275248; }
@@ -153,6 +159,8 @@
     .home-contact-layout { grid-template-columns: 1fr; gap: 22px; }
     .home-hero-actions a, .contact-call { flex: 1 1 auto; }
     .home-frame { width: 88%; }
+    .phase2 { grid-template-columns: 1fr; }
+    .phase2 img { order: -1; height: auto; min-height: 0; aspect-ratio: 2; }
     .section-heading, .news-layout { display: grid; gap: 10px; }
     .solution-grid { grid-template-columns: 1fr; gap: 18px; }
     .solution-name { margin-top: 16px; }
